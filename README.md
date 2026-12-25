@@ -5,4 +5,4 @@ I'm an Electronics and Computer Engineering student with a keen interest in tech
 
 Interests: Software Development · Embedded Systems · IoT · Quantum Computing · Electronics
 
-LinkedIn: https://www.linkedin.com/in/abinav-k/
+LinkedIn: https://www.linkedin.com/in/abinav-kumar-k-6459b831a?utm_source=share_via&utm_content=profile&utm_medium=member_android
